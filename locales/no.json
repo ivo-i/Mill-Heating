@@ -3,10 +3,46 @@
         "title": "Legg til Mill-varmeovn",
         "intro": "Hvis en gyldig Mill-konto er konfigurert i appinnstillingsdelen av Homey, vil ovnene i din Mill-konto bli listet opp.",
         "buttonClose": "Lukk",
+        "buttonNext": "Neste",
+        "conFailed": "Tilkobling feilet. Sjekk IP-adressen og prøv igjen.",
+        "conSuccess": "Tilkobling vellykket!",
         "messages": {
-            "busyValidation": "Validerer kontoinnstillinger...",
+            "autoscanFailed": "Autoscan feilet. Sjekk at du har lagt til enheter i Mill-appen.",
+            "busyAutoscan": "Autoscan pågår...",
+            "busyDiscover": "Prøver å finne Mill-enheter...",
+            "busyValidation": "Kontrollerer kontoinnstillinger...",
             "busyGetHeaters": "Henter varmeovner fra konto...",
+            "noDevices": "Fant ingen Mill-enheter i Cloud API. Sjekk at du har lagt til enheter i Mill-appen.",
             "notAuthorized": "Vennligst skriv inn korrekte Mill-innloggingsdetaljer i Innstillinger før du prøver å pare nye enheter"
+        },
+        "login": {
+            "title": "Mill-innloggingsdetaljer",
+            "username": "E-postadresse/telefonnummer (inkl. landskode (+47))",
+            "password": "Passord",
+            "login": "Logg inn"
+        },
+        "stepOne": {
+            "one": {
+                "title": "Hvilket API vil du bruke?",
+                "choice": "Velg mellom lokal API og Cloud API",
+                "cloud": "Cloud API",
+                "local": "Lokal API (Kun Gen 3) Nettverk scan",
+                "local2": "Lokal API (Kun Gen 3) IP adresse"
+            },
+            "two": {
+                "title": "Skriv inn IP-adresse til Mill-ovnen for lokal API",
+                "target": "IP-adresse",
+                "note": "MERK!",
+                "noteText": "Du bør sette fast IP til Mill-ovnene dine hvis du skal bruke lokalt API, for å slippe å måtte legge inn ovnene på nytt.",
+                "test": "Test tilkobling"
+            },
+            "three": {
+                "title": "Autoscan",
+                "choice": "Velg en vanlig gateway adresse eller spesifiser en annen:",
+                "other": "Annen",
+                "note": "Autoscan vil automatisk prøve å legge til alle Mill-enheter som er tilkoblet samme nettverk som Homey. Dette er kun mulig med lokalt API. Dette kan ta en stund. Vær tålmodig, og ikke lukk paringsvinduet før autoscan er ferdig. Du vil ikke få noen indikasjoner/meldinger før autoscan er ferdig.",
+                "autoscan": "Autoscan"
+            }
         }
     },
     "settings": {

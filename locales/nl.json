@@ -3,17 +3,53 @@
         "title": "Voeg Mill-verwarming toe",
         "intro": "Als er een geldige Mill-account is geconfigureerd in het app-instellingengedeelte van Homey, worden de kachels in uw Mill-account vermeld.",
         "buttonClose": "Sluiten",
+        "buttonNext": "Volgende",
+        "conFailed": "Verbinding mislukt. Controleer het IP-adres en probeer het opnieuw.",
+        "conSuccess": "Verbinding geslaagd!",
         "messages": {
-            "busyValidation": "Valideer accountinstellingen...",
+            "autoscanFailed": "Autoscan mislukt. Controleer of je apparaten hebt toegevoegd in de Mill-app.",
+            "busyAutoscan": "Autoscan wordt uitgevoerd...",
+            "busyDiscover": "Mill-apparaten worden gezocht...",
+            "busyValidation": "Accountinstellingen controleren...",
             "busyGetHeaters": "Haal kachels van account...",
-            "notAuthorized": "Voer de juiste Mill-inloggegevens in bij Instellingen voordat u nieuwe apparaten probeert te koppelen"
+            "noDevices": "Geen Mill-apparaten gevonden in Cloud API. Controleer of je apparaten hebt toegevoegd in de Mill-app.",
+            "notAuthorized": "Voer je Mill-inloggegevens in bij instellingen voordat je nieuwe apparaten probeert te koppelen"
+        },
+        "login": {
+            "title": "Mill-inloggegevens",
+            "username": "E-mailadres/telefoonnummer (incl. landcode (+31))",
+            "password": "Wachtwoord",
+            "login": "Inloggen"
+        },
+        "stepOne": {
+            "one": {
+                "title": "Welke API wilt je gebruiken?",
+                "choice": "Kies tussen Local API en Cloud API",
+                "cloud": "Cloud API",
+                "local": "Lokale API (Gen 3 apparaten) Netwerkscan",
+                "local2": "Lokale API (Gen 3 apparaten) IP-adres"
+            },
+            "two": {
+                "title": "Voer het IP-adres van de Mill-kachel in voor de lokale API",
+                "target": "IP-adres",
+                "note": "OPMERKING!",
+                "noteText": "Je moet een statisch IP-adres instellen voor je Mill-kachels als je de lokale API gaat gebruiken, om te voorkomen dat je de kachels opnieuw moet invoeren.",
+                "test": "Test verbinding"
+            },
+            "three": {
+                "title": "Autoscan",
+                "choice": "Selecteer een standaardgatewayadres of geef een ander adres op:",
+                "other": "Andere",
+                "note": "Autoscan zal automatisch proberen alle Mill-apparaten toe te voegen die zijn verbonden met hetzelfde netwerk als Homey. Dit is alleen mogelijk met de lokale API. Dit kan even duren. Wees geduldig en sluit het koppelvenster niet voordat de autoscan is voltooid. Je ontvangt geen aanwijzingen/berichten totdat de autoscan is voltooid.",
+                "autoscan": "Autoscan"
+            }
         }
     },
     "settings": {
         "title": "Mill-instellingen",
         "account": {
             "title": "Account",
-            "intro": "Voordat je kachels kunt toevoegen, moet je je Mill-inloggegevens invoeren. De inloggegevens worden alleen lokaal op uw Homey opgeslagen.",
+            "intro": "Voordat je kachels kunt toevoegen, moet je je Mill-inloggegevens invoeren. De inloggegevens worden alleen lokaal op je Homey opgeslagen.",
             "credentials": "Mill-inloggegevens",
             "fieldUsername": "Gebruikersnaam",
             "fieldPassword": "Wachtwoord",
@@ -24,8 +60,8 @@
             "buttonClear": "Wis accountinstellingen",
             "messages": {
                 "errorSaving": "Helaas hebben we een fout van Mill ontvangen:\r\n\r\n__error__",
-                "successSaving": "Accountinstellingen zijn succesvol opgeslagen",
-                "errorClearing": "Helaas hebben we een fout ondervonden bij het wissen van de accountinstellingen:\r\n\r\n__error__",
+                "successSaving": "Accountinstellingen succesvol opgeslagen",
+                "errorClearing": "Er is een fout opgetreden bij het wissen van de accountinstellingen:\r\n\r\n__error__",
                 "successClearing": "Accountinstellingen succesvol gewist",
                 "errorInvalidInterval": "Ongeldige polling-interval. Voer een getal in tussen 60 en 3600."
             }

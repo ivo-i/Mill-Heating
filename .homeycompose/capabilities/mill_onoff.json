@@ -17,7 +17,7 @@
     "false": {
       "en": "Idle",
       "no": "Inaktiv",
-      "nl": "Stil"
+      "nl": "Inactief"
     }
   },
   "desc": {
@@ -36,6 +36,6 @@
   "insightsTitleFalse": {
     "en": "Idle",
     "no": "Inaktiv",
-    "nl": "Stil"
+    "nl": "Inactief"
   }
 }

@@ -1,15 +1,11 @@
 <header class="homey-header">
-	<h1 class="homey-title">
-		Mill Heating
-	</h1>
-	<p class="homey-subtitle">
-		Sjekker om bruker er logget inn...
-	</p>
+	<h1 class="homey-title">Mill Heating</h1>
+	<p class="homey-subtitle" data-i18n="pair.messages.busyValidation"></p>
 </header>
 <script type="application/javascript">
 	Homey.showLoadingOverlay();
-	Homey.setTitle(Homey.__("Mill Heating"));
-	Homey.setSubtitle(Homey.__("Sjekker om bruker er logget inn..."));
+	Homey.setTitle("Mill Heating");
+	Homey.setSubtitle(Homey.__("pair.messages.busyValidation"));
 
 	Homey.emit('startPairing').then(function (result) {
 		Homey.hideLoadingOverlay();

@@ -2,17 +2,20 @@
   "type": "enum",
   "title": {
     "en": "Fan mode",
+    "nl": "Ventilator modus",
     "no": "Vifter modus"
   },
   "desc": {
     "en": "Mode of the fan",
-    "no": "viftermodus"
+    "nl": "Modus van de ventilator",
+    "no": "Viftermodus"
   },
   "values": [
     {
       "id": "HARD_OFF",
       "title": {
         "en": "Hard off",
+        "nl": "Hard uit",
         "no": "Hardt av"
       }
     },
@@ -20,6 +23,7 @@
       "id": "SOFT_OFF",
       "title": {
         "en": "Off",
+        "nl": "Uit",
         "no": "Av"
       }
     },
@@ -27,13 +31,15 @@
       "id": "AUTO",
       "title": {
         "en": "Auto",
-        "no": "Auto"      
+        "nl": "Auto",
+        "no": "Auto"
       }
     },
     {
       "id": "SLEEP",
       "title": {
         "en": "Night",
+        "nl": "Nacht",
         "no": "Natt"
       }
     },
@@ -41,6 +47,7 @@
       "id": "BOOST",
       "title": {
         "en": "Boosted",
+        "nl": "Versterkt",
         "no": "Forsterket"
       }
     },
@@ -48,6 +55,7 @@
       "id": "MANUAL_LEVEL1",
       "title": {
         "en": "Manual til level 1",
+        "nl": "Handmatig op niveau 1",
         "no": "Manuelt på nivå 1"
       }
     },
@@ -55,6 +63,7 @@
       "id": "MANUAL_LEVEL2",
       "title": {
         "en": "Manual til level 2",
+        "nl": "Handmatig op niveau 2",
         "no": "Manuelt på nivå 2"
       }
     },
@@ -62,6 +71,7 @@
       "id": "MANUAL_LEVEL3",
       "title": {
         "en": "Manual til level 3",
+        "nl": "Handmatig op niveau 3",
         "no": "Manuelt på nivå 3"
       }
     },
@@ -69,6 +79,7 @@
       "id": "MANUAL_LEVEL4",
       "title": {
         "en": "Manual til level 4",
+        "nl": "Handmatig op niveau 4",
         "no": "Manuelt på nivå 4"
       }
     },
@@ -76,6 +87,7 @@
       "id": "MANUAL_LEVEL5",
       "title": {
         "en": "Manual til level 5",
+        "nl": "Handmatig op niveau 5",
         "no": "Manuelt på nivå 5"
       }
     },
@@ -83,6 +95,7 @@
       "id": "MANUAL_LEVEL6",
       "title": {
         "en": "Manual til level 6",
+        "nl": "Handmatig op niveau 6",
         "no": "Manuelt på nivå 6"
       }
     },
@@ -90,6 +103,7 @@
       "id": "MANUAL_LEVEL7",
       "title": {
         "en": "Manual at level 7",
+        "nl": "Handmatig op niveau 7",
         "no": "Manuelt på nivå 7"
       }
     }

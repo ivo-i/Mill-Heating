@@ -1,24 +1,23 @@
 <form class="homey-form" id="pairStepOneForm">
 	<fieldset class="homey-form-fieldset">
-		<legend class="homey-form-legend">Hvilket API vil du bruke?</legend>
+		<legend class="homey-form-legend" data-i18n="pair.stepOne.one.title"></legend>
 		<div class="homey-form-group">
 			<fieldset class="homey-form-radio-set">
-				<legend class="homey-form-radio-set-title">Velg mellom lokal API og Cloud API
-				</legend>
+				<legend class="homey-form-radio-set-title" data-i18n="pair.stepOne.one.choice"></legend>
 				<label class="homey-form-radio">
 					<input class="homey-form-radio-input" type="radio" name="selectAPI" value="cloud" />
 					<span class="homey-form-radio-checkmark"></span>
-					<span class="homey-form-radio-text">Cloud API</span>
+					<span class="homey-form-radio-text" data-i18n="pair.stepOne.one.cloud"></span>
 				</label>
 				<label class="homey-form-radio">
 					<input class="homey-form-radio-input" type="radio" name="selectAPI" value="local" />
 					<span class="homey-form-radio-checkmark"></span>
-					<span class="homey-form-radio-text">Lokal API (Kun Gen 3 enheter) Nettverk scan</span>
+					<span class="homey-form-radio-text" data-i18n="pair.stepOne.one.local"></span>
 				</label>
 				<label class="homey-form-radio">
 					<input class="homey-form-radio-input" type="radio" name="selectAPI" value="local2" />
 					<span class="homey-form-radio-checkmark"></span>
-					<span class="homey-form-radio-text">Lokal API (Kun Gen 3 enheter) IP adresse</span>
+					<span class="homey-form-radio-text" data-i18n="pair.stepOne.one.local2"></span>
 				</label>
 			</fieldset>
 		</div>
@@ -26,27 +25,26 @@
 </form>
 <form class="homey-form" id="localAPIFormManual" style="display: none; margin-top: 50px;">
 	<fieldset class="homey-form-fieldset">
-		<legend class="homey-form-legend">Skriv inn IP-adresse til Mill-ovnen for lokal API</legend>
+		<legend class="homey-form-legend" data-i18n="pair.stepOne.two.title"></legend>
 		<div class="homey-form-group">
-			<label class="homey-form-label" for="target">IP-adresse</label>
+			<label class="homey-form-label" for="target" data-i18n="pair.stepOne.two.target"></label>
 			<input class="homey-form-input" id="target" type="text" value="" />
-			<p style="margin-top: 5px;"><b style="color: red;">MERK! </b>Du bør sette fast IP til Mill-ovnene dine hvis
-				du skal bruke lokalt API, for å slippe å måtte legge inn ovnene på nytt.</p>
+			<p style="margin-top: 5px;"><b style="color: red;" data-i18n="pair.stepOne.two.note"></b> <span data-i18n="pair.stepOne.two.noteText"></span></p>
 		</div>
 		<div class="homey-form-group">
-			<button class="homey-button-primary-full" id="testConnection">Test tilkobling</button>
+			<button class="homey-button-primary-full" id="testConnection" data-i18n="pair.stepOne.two.test"></button>
 		</div>
 	</fieldset>
-	<fieldset class="homey-form-fieldset" id="errorField" style="display: none;">
-		<p id="conFailed" style="display: none;">Tilkobling feilet. Sjekk IP-adressen og prøv igjen.</p>
-		<p id="cloudError" style="display: none;">Tilkobling vellykket!</p>
+	<fieldset class="homey-form-fieldset" id="messageField" style="display: none;">
+		<p id="conFailed" style="display: none;" data-i18n="pair.conFailed"></p>
+		<p id="conSuccess" style="display: none;" data-i18n="pair.conSuccess"></p>
 	</fieldset>
 </form>
 <form class="homey-form" id="localAPIForm" style="display: none; margin-top: 50px;">
 	<fieldset class="homey-form-fieldset">
-		<legend class="homey-form-legend">Autoscan</legend>
+		<legend class="homey-form-legend" data-i18n="pair.stepOne.three.title"></legend>
 		<div class="homey-form-group">
-			<p>Velg en vanlig gateway adresse eller spesifiser en annen:</p>
+			<p data-i18n="pair.stepOne.three.choice"></p>
 			<label class="homey-form-radio">
 				<input class="homey-form-radio-input" type="radio" name="gateway" value="192.168.1.1" checked>
 				<span class="homey-form-radio-checkmark"></span>
@@ -65,46 +63,42 @@
 			<label class="homey-form-radio">
 				<input class="homey-form-radio-input" type="radio" name="gateway" value="other">
 				<span class="homey-form-radio-checkmark"></span>
-				<span class="homey-form-radio-text">Annen</span>
+				<span class="homey-form-radio-text" data-i18n="pair.stepOne.three.other"></span>
 			</label>
 			<input class="homey-form-input" id="gateway" type="text" value="" style="display: none; margin-top: 5px;" />
 			<input class="homey-form-input" id="gatewayAddress" type="text" value="192.168.1.1" style="display: none;" />
 		</div>
-		<p style="margin-top: 5px;">Autoscan vil automatisk prøve å legge til alle Mill-enheter som er tilkoblet samme
-			nettverk
-			som Homey. Dette er kun mulig med lokalt API. Dette kan ta en stund. Vær tålmodig, og ikke lukk
-			paringsvinduet før autoscan er ferdig. Du vil ikke få noen indikasjoner/meldinger før autoscan er ferdig.
-		</p>
+		<p style="margin-top: 5px;" data-i18n="pair.stepOne.three.note"></p>
 		<div class="homey-form-group">
-			<button class="homey-button-primary-full" id="autoscan">Autoscan</button>
+			<button class="homey-button-primary-full" id="autoscan" data-i18n="pair.stepOne.three.autoscan"></button>
 		</div>
 	</fieldset>
-	<fieldset class="homey-form-fieldset" id="errorField" style="display: none;">
-		<p id="conFailed" style="display: none;">Tilkobling feilet. Sjekk IP-adressen og prøv igjen.</p>
-		<p id="cloudError" style="display: none;">Tilkobling vellykket!</p>
+	<fieldset class="homey-form-fieldset" id="messageField" style="display: none;">
+		<p id="conFailed" style="display: none;" data-i18n="pair.conFailed"></p>
+		<p id="conSuccess" style="display: none;" data-i18n="pair.conSuccess"></p>
 	</fieldset>
 </form>
 <fieldset class="homey-form-fieldset" id="autoScanMessage" style="display: block;">
 	<div id="autoscanMessages"></div>
 </fieldset>
-<button class="homey-button-primary-full" id="nextButton" style="display: none; margin-top: 25px;">Neste</button>
+<button class="homey-button-primary-full" id="nextButton" style="display: none; margin-top: 25px;" data-i18n="pair.buttonNext"></button>
 <script type="application/javascript">
-	Homey.setTitle(Homey.__("Mill Heating"));
+	Homey.setTitle("Mill Heating");
 
 	$('input[type=radio][name=selectAPI]').change(function() {
-		$('#errorField').hide();
+		$('#messageField').hide();
 		$('#conFailed').hide();
-		$('#cloudError').hide();
+		$('#conSuccess').hide();
 
-		if (this.value == 'cloud') {
+		if (this.value === 'cloud') {
 			$('#localAPIForm').hide();
 			$('#localAPIFormManual').hide();
 			$('#nextButton').show();
-		} else if (this.value == 'local') {
+		} else if (this.value === 'local') {
 			$('#localAPIForm').show();
 			$('#localAPIFormManual').hide();
 			$('#nextButton').hide();
-		} else if (this.value == 'local2') {
+		} else if (this.value === 'local2') {
 			$('#localAPIFormManual').show();
 			$('#localAPIForm').hide();
 			$('#nextButton').hide();
@@ -118,20 +112,19 @@
 
 	$('#testConnection').on('click', function(e) {
 		e.preventDefault();
-		$('#errorField').hide();
+		$('#messageField').hide();
 		$('#conFailed').hide();
-		$('#cloudError').hide();
+		$('#conSuccess').hide();
 
 		const target = $('#target').val();
 		console.log("Testing connection to " + target);
 		Homey.emit('pingLocalDevice', target).then(function(result) {
-			//console.log(result);
 			if (result.error) {
 				console.log("Connection failed.");
-				$('#cloudError').hide();
-				$('#errorField').show();
+				$('#conSuccess').hide();
+				$('#messageField').show();
 				$('#conFailed').show();
-				return Homey.alert("Tilkobling feilet. Sjekk IP-adressen og prøv igjen.");
+				return Homey.alert(Homey.__("pair.conFailed"));
 			} else {
 				console.log("Connection successful.");
 				//Homey.alert("Tilkobling vellykket!");
@@ -145,14 +138,8 @@
 		const target = $('#gatewayAddress').val() || $('#gateway').val();
 		console.log("Testing connection to gateway " + target + ", including subnets.");
 		$('#autoScanMessage').show();
-		Homey.setTitle(Homey.__({
-			"en": "Autoscan in progress...",
-			"no": "Autoscan pågår..."
-		}));
-		Homey.setSubtitle(Homey.__({
-			"en": "Trying to discover Mill devices...",
-			"no": "Prøver å finne Mill-enheter..."
-		}));
+		Homey.setTitle(Homey.__("pair.messages.busyAutoscan"));
+		Homey.setSubtitle(Homey.__("pair.messages.busyDiscover"));
 		$('#pairStepOneForm').hide();
 		$('#nextButton').hide();
 		$('#localAPIForm').hide();
@@ -161,10 +148,10 @@
 			console.log(result);
 			if (result.error) {
 				console.log("Connection failed.");
-				$('#cloudError').hide();
-				$('#errorField').show();
+				$('#conSuccess').hide();
+				$('#messageField').show();
 				$('#conFailed').show();
-				return Homey.alert("Autoscan feilet. Sjekk at du har lagt til enheter i Mill-appen.");
+				return Homey.alert(Homey.__("pair.messages.autoscanFailed"));
 			} else {
 				console.log("Connection successful.");
 				//Homey.alert("Tilkobling vellykket!");
@@ -215,10 +202,10 @@
 				console.log(response);
 				if (response.error) {
 					Homey.setNavigationClose();
-					$('#errorField').show();
-					$('#cloudError').show();
+					$('#messageField').show();
+					$('#conSuccess').show();
 					$('#conFailed').hide();
-					return Homey.alert("Fant ingen Mill-enheter i Cloud API. Sjekk at du har lagt til enheter i Mill-appen.");
+					return Homey.alert(Homey.__("pair.messages.noDevices"));
 				} else {
 					return Homey.nextView();
 				}

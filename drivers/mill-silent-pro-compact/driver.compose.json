@@ -1,10 +1,6 @@
 {
   "name": {
-    "en": "Mill Silent Pro Compact",
-    "no": "Mill Silent Pro Compact",
-    "se": "Mill Silent Pro Compact",
-    "da": "Mill Silent Pro Compact",
-    "nl": "Mill Silent Pro Compact"
+    "en": "Mill Silent Pro Compact"
   },
   "class": "thermostat",
   "capabilities": [
@@ -24,19 +20,22 @@
     "alarm_temperature": {
       "title": { 
       	"en": "Temperature Alarm",
-        "no": "Temperatur Alarm"
+        "no": "Temperatur Alarm",
+        "nl": "Temperatuur alarm"
       }
     },
     "alarm_humidity": {
       "title": { 
         "en": "Humidity Alarm",  
-        "no": "Luftfuktighet Alarm"
+        "no": "Luftfuktighet Alarm",
+        "nl": "Vochtigheid alarm"
       }
     },
     "alarm_tvoc": {
       "title": { 
         "en": "TVOC Alarm",  
-        "no": "TVOC-Alarm"
+        "no": "TVOC-Alarm",
+        "nl": "TVOC alarm"
       }
     }
   },

@@ -5,7 +5,7 @@
             "title": {
                 "en": "Maximum power setting has changed",
                 "no": "Maximum power setting has changed",
-                "nl": "Maximum power setting has changed"
+                "nl": "Maximaal vermogen instelling is gewijzigd"
             },
             "args": [],
             "tokens": [
@@ -15,7 +15,7 @@
                     "title": {
                         "en": "Maximum power",
                         "no": "Maximum power",
-                        "nl": "Maximum power"
+                        "nl": "Maximaal vermogen"
                     },
                     "example": "100"
                 }
@@ -26,12 +26,12 @@
             "title": {
                 "en": "Maximum power setting has been changed",
                 "no": "Maximum power setting has been changed",
-                "nl": "Maximum power setting has been changed"
+                "nl": "Maximaal vermogen instelling is gewijzigd"
             },
             "titleFormatted": {
                 "en": "Maximum power setting has been changed to [[mill_gen3oil_max_power_percentage]]",
                 "no": "Maximum power setting has been changed to [[mill_gen3oil_max_power_percentage]]",
-                "nl": "Maximum power setting has been changed to [[mill_gen3oil_max_power_percentage]]"
+                "nl": "Maximaal vermogen instelling is gewijzigd naar [[mill_gen3oil_max_power_percentage]]"
             },
             "args": [
                 {
@@ -40,39 +40,31 @@
                     "title": {
                         "en": "Maximum power",
                         "no": "Maximum power",
-                        "nl": "Maximum power"
+                        "nl": "Maximaal vermogen"
                     },
                     "values": [
                         {
                             "id": "0",
                             "label": {
-                                "en": "0%",
-                                "no": "0%",
-                                "nl": ""
+                                "en": "0%"
                             }
                         },
                         {
                             "id": "40",
                             "label": {
-                                "en": "40%",
-                                "no": "40%",
-                                "nl": "40%"
+                                "en": "40%"
                             }
                         },
                         {
                             "id": "60",
                             "label": {
-                                "en": "60%",
-                                "no": "60%",
-                                "nl": "60%"
+                                "en": "60%"
                             }
                         },
                         {
                             "id": "100",
                             "label": {
-                                "en": "100%",
-                                "no": "100%",
-                                "nl": "100%"
+                                "en": "100%"
                             }
                         }
                     ]
@@ -86,12 +78,12 @@
             "title": {
                 "en": "Maximum power percentage !{{is|isn't}}",
                 "no": "Maximum power percentage !{{is|isn't}}",
-                "nl": "Maximum power percentage !{{is|isn't}}"
+                "nl": "Maximaal vermogen percentage !{{is|is niet}}"
             },
             "titleFormatted": {
                 "en": "Maximum power percentage !{{is|isn't}} [[mill_gen3oil_max_power_percentage]]",
                 "no": "Maximum power percentage !{{is|isn't}} [[mill_gen3oil_max_power_percentage]]",
-                "nl": "Maximum power percentage !{{is|isn't}} [[mill_gen3oil_max_power_percentage]]"
+                "nl": "Maximum power percentage !{{is|is niet}} [[mill_gen3oil_max_power_percentage]]"
             },
             "args": [
                 {
@@ -100,39 +92,31 @@
                     "title": {
                         "en": "Maximum power",
                         "no": "Maximum power",
-                        "nl": "Maximum power"
+                        "nl": "Maximaal vermogen"
                     },
                     "values": [
                         {
                             "id": "0",
                             "label": {
-                                "en": "0%",
-                                "no": "0%",
-                                "nl": "0%"
+                                "en": "0%"
                             }
                         },
                         {
                             "id": "40",
                             "label": {
-                                "en": "40%",
-                                "no": "40%",
-                                "nl": "40%"
+                                "en": "40%"
                             }
                         },
                         {
                             "id": "60",
                             "label": {
-                                "en": "60%",
-                                "no": "60%",
-                                "nl": "60%"
+                                "en": "60%"
                             }
                         },
                         {
                             "id": "100",
                             "label": {
-                                "en": "100%",
-                                "no": "100%",
-                                "nl": "100%"
+                                "en": "100%"
                             }
                         }
                     ]
@@ -146,12 +130,12 @@
             "title": {
                 "en": "Set maximum power",
                 "no": "Set maximum power",
-                "nl": "Set maximum power"
+                "nl": "Zet maximaal vermogen"
             },
             "titleFormatted": {
                 "en": "Set maximum power to [[mill_gen3oil_max_power_percentage]]",
                 "no": "Set maximum power to [[mill_gen3oil_max_power_percentage]]",
-                "nl": "Set maximum power to [[mill_gen3oil_max_power_percentage]]"
+                "nl": "Zet maximaal vermogen naar [[mill_gen3oil_max_power_percentage]]"
             },
             "args": [
                 {
@@ -160,39 +144,31 @@
                     "title": {
                         "en": "Maximum power",
                         "no": "Maximum power",
-                        "nl": "Maximum power"
+                        "nl": "Maximaal vermogen"
                     },
                     "values": [
                         {
                             "id": "0",
                             "label": {
-                                "en": "0%",
-                                "no": "0%",
-                                "nl": "0%"
+                                "en": "0%"
                             }
                         },
                         {
                             "id": "40%",
                             "label": {
-                                "en": "40%",
-                                "no": "40%",
-                                "nl": "40%"
+                                "en": "40%"
                             }
                         },
                         {
                             "id": "60",
                             "label": {
-                                "en": "60%",
-                                "no": "60%",
-                                "nl": "60%"
+                                "en": "60%"
                             }
                         },
                         {
                             "id": "100",
                             "label": {
-                                "en": "100%",
-                                "no": "100%",
-                                "nl": "100%"
+                                "en": "100%"
                             }
                         }
                     ]
