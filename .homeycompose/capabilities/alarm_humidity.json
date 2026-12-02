@@ -2,7 +2,11 @@
     "type": "boolean",
     "uiComponent": "sensor",
     "icon": "/drivers/mill-sense/assets/humidity.svg",
-    "title": "Humidity Alarm",
+    "title": {
+        "en": "Humidity Alarm",
+        "nl": "Vochtigheid alarm",
+        "no": "Fuktighetsalarm"
+    },
     "getable": true,
     "setable": false,
     "insights": true

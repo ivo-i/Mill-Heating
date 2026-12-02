@@ -1,10 +1,6 @@
 {
   "name": {
-    "en": "Mill Sense Air",
-    "no": "Mill Sense Air",
-    "se": "Mill Sense Air",
-    "da": "Mill Sense Air",
-    "nl": "Mill Sense Air"
+    "en": "Mill Sense Air"
   },
   "class": "sensor",
   "capabilities": [
@@ -27,13 +23,15 @@
     "alarm_temperature": {
       "title": {
         "en": "Temperature Alarm",
-        "no": "Temperatur Alarm"
+        "no": "Temperatur Alarm",
+        "nl": "Temperatuur alarm"
       }
     },
     "alarm_humidity": {
       "title": {
         "en": "Humidity Alarm",
-        "no": "Luftfuktighet Alarm"
+        "no": "Luftfuktighet Alarm",
+        "nl": "Vochtigheid alarm"
       }
     },
     "alarm_eco2": {
@@ -43,7 +41,11 @@
       "title": "TVOC Alarm"
     },
     "alarm_charging_status": {
-      "title": "Charging"
+      "title": {
+        "en": "Charging",
+        "no": "Lading",
+        "nl": "Opladen"
+      }
     }
   },
   "energy": {

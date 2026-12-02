@@ -12,9 +12,7 @@
                     "name": "measure_tvoc",
                     "type": "number",
                     "title": {
-                        "en": "TVOC",
-                        "no": "TVOC",
-                        "nl": "TVOC"
+                        "en": "TVOC"
                     },
                     "example": 800
                 }
@@ -25,8 +23,9 @@
         {
             "id": "alarm_temperature",
             "title": {
-                "en": "Temperatre alarm !{{is|isn't}} active",
-                "no": "Temperatur alarm !{{|ikke}} aktiv"
+                "en": "Temperature alarm !{{is|isn't}} active",
+                "no": "Temperatur alarm !{{|ikke}} aktiv",
+                "nl": "Temperatuur alarm !{{is|is niet}} actief"
             },
             "args": []
         },
@@ -34,7 +33,8 @@
             "id": "alarm_humidity",
             "title": {
                 "en": "Humidity alarm !{{is|isn't}} active",
-                "no": "Luftfuktighetsalarm !{{|ikke}} aktiv"
+                "no": "Luftfuktighetsalarm !{{|ikke}} aktiv",
+                "nl": "Vochtigheidsalarm !{{is|is niet}} actief"
             },
             "args": []
         },
@@ -42,7 +42,8 @@
             "id": "alarm_eco2",
             "title": {
                 "en": "CO2 alarm !{{is|isn't}} active",
-                "no": "CO2-alarm !{{|ikke}} aktiv"
+                "no": "CO2-alarm !{{|ikke}} aktiv",
+                "nl": "CO2 alarm !{{is|is niet}} actief"
             },
             "args": []
         },
@@ -50,7 +51,8 @@
             "id": "alarm_tvoc",
             "title": {
                 "en": "TVOC alarm !{{is|isn't}} active",
-                "no": "TVOC-alarm !{{|ikke}} aktiv"
+                "no": "TVOC-alarm !{{|ikke}} aktiv",
+                "nl": "TVOC alarm !{{is|is niet}} actief"
             },
             "args": []
         },
@@ -58,7 +60,8 @@
             "id": "alarm_charging_status",
             "title": {
                 "en": "!{{Is|Isn't}} in charging mode",
-                "no": "Er !{{|ikke}} i ladding modus"
+                "no": "Er !{{|ikke}} i ladding modus",
+                "nl": "!{{Is|Is niet}} in opladen modus"
             },
             "args": []
         }

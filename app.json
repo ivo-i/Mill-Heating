@@ -5,29 +5,29 @@
   "compatibility": ">=5.0.0",
   "sdk": 3,
   "name": {
-    "en": "Mill Heating",
-    "no": "Mill Heating",
-    "nl": "Mill Heating"
+    "en": "Mill Heating"
   },
   "tags": {
     "en": [
       "mill",
       "heating",
-      "oven",
+      "heater",
       "millheating",
       "millnorway"
     ],
     "no": [
       "mill",
       "heating",
-      "oven",
+      "varme",
+      "varmeapparat",
       "millheating",
       "millnorway"
     ],
     "nl": [
       "mill",
       "heating",
-      "oven",
+      "verwarmen",
+      "verwarming",
       "millheating",
       "millnorway"
     ]
@@ -35,7 +35,7 @@
   "description": {
     "en": "Where Heating Meets Innovation – Feel the Warmth, Control the Future! 🚀🔥",
     "no": "Oppvarming møter innovasjon – Føl varmen, styr fremtiden! 🚀🔥",
-    "nl": "Verwarming Ontmoet Innovatie – Voel de Warmte, Beheers de Toekomst! 🚀🔥"
+    "nl": "Verwarming ontmoet innovatie – Voel de warmte, beheers de toekomst! 🚀🔥"
   },
   "author": {
     "name": "Ivelin Ivanov",
@@ -105,7 +105,7 @@
         "title": {
           "en": "Thermostat mode has changed",
           "no": "Termostatmodus har endret seg",
-          "nl": "Modus van de thermostaat is gewijzigd"
+          "nl": "Thermostaat modus is gewijzigd"
         },
         "args": [
           {
@@ -202,9 +202,7 @@
             "name": "measure_tvoc",
             "type": "number",
             "title": {
-              "en": "TVOC",
-              "no": "TVOC",
-              "nl": "TVOC"
+              "en": "TVOC"
             },
             "example": 800
           }
@@ -222,7 +220,7 @@
         "title": {
           "en": "Maximum power setting has changed",
           "no": "Maximum power setting has changed",
-          "nl": "Maximum power setting has changed"
+          "nl": "Maximaal vermogen instelling is gewijzigd"
         },
         "args": [
           {
@@ -238,7 +236,7 @@
             "title": {
               "en": "Maximum power",
               "no": "Maximum power",
-              "nl": "Maximum power"
+              "nl": "Maximaal vermogen"
             },
             "example": "100"
           }
@@ -249,12 +247,12 @@
         "title": {
           "en": "Maximum power setting has been changed",
           "no": "Maximum power setting has been changed",
-          "nl": "Maximum power setting has been changed"
+          "nl": "Maximaal vermogen instelling is gewijzigd"
         },
         "titleFormatted": {
           "en": "Maximum power setting has been changed to [[mill_gen3oil_max_power_percentage]]",
           "no": "Maximum power setting has been changed to [[mill_gen3oil_max_power_percentage]]",
-          "nl": "Maximum power setting has been changed to [[mill_gen3oil_max_power_percentage]]"
+          "nl": "Maximaal vermogen instelling is gewijzigd naar [[mill_gen3oil_max_power_percentage]]"
         },
         "args": [
           {
@@ -268,39 +266,31 @@
             "title": {
               "en": "Maximum power",
               "no": "Maximum power",
-              "nl": "Maximum power"
+              "nl": "Maximaal vermogen"
             },
             "values": [
               {
                 "id": "0",
                 "label": {
-                  "en": "0%",
-                  "no": "0%",
-                  "nl": ""
+                  "en": "0%"
                 }
               },
               {
                 "id": "40",
                 "label": {
-                  "en": "40%",
-                  "no": "40%",
-                  "nl": "40%"
+                  "en": "40%"
                 }
               },
               {
                 "id": "60",
                 "label": {
-                  "en": "60%",
-                  "no": "60%",
-                  "nl": "60%"
+                  "en": "60%"
                 }
               },
               {
                 "id": "100",
                 "label": {
-                  "en": "100%",
-                  "no": "100%",
-                  "nl": "100%"
+                  "en": "100%"
                 }
               }
             ]
@@ -329,12 +319,12 @@
         "title": {
           "en": "Thermostat mode !{{is|isn't}}",
           "no": "Termostatmodus !{{er|er ikke}}",
-          "nl": "Thermostaat mode !{{is|is niet}}"
+          "nl": "Thermostaat modus !{{is|is niet}}"
         },
         "titleFormatted": {
           "en": "Thermostat mode !{{is|isn't}} [[mill_mode]]",
           "no": "Termostatmodus !{{er|er ikke}} [[mill_mode]]",
-          "nl": "Thermostaat mode !{{is|is niet}} [[mill_mode]]"
+          "nl": "Thermostaat modus !{{is|is niet}} [[mill_mode]]"
         },
         "args": [
           {
@@ -398,8 +388,9 @@
       {
         "id": "alarm_temperature",
         "title": {
-          "en": "Temperatre alarm !{{is|isn't}} active",
-          "no": "Temperatur alarm !{{|ikke}} aktiv"
+          "en": "Temperature alarm !{{is|isn't}} active",
+          "no": "Temperatur alarm !{{|ikke}} aktiv",
+          "nl": "Temperatuur alarm !{{is|is niet}} actief"
         },
         "args": [
           {
@@ -413,7 +404,8 @@
         "id": "alarm_humidity",
         "title": {
           "en": "Humidity alarm !{{is|isn't}} active",
-          "no": "Luftfuktighetsalarm !{{|ikke}} aktiv"
+          "no": "Luftfuktighetsalarm !{{|ikke}} aktiv",
+          "nl": "Vochtigheidsalarm !{{is|is niet}} actief"
         },
         "args": [
           {
@@ -427,7 +419,8 @@
         "id": "alarm_eco2",
         "title": {
           "en": "CO2 alarm !{{is|isn't}} active",
-          "no": "CO2-alarm !{{|ikke}} aktiv"
+          "no": "CO2-alarm !{{|ikke}} aktiv",
+          "nl": "CO2 alarm !{{is|is niet}} actief"
         },
         "args": [
           {
@@ -441,7 +434,8 @@
         "id": "alarm_tvoc",
         "title": {
           "en": "TVOC alarm !{{is|isn't}} active",
-          "no": "TVOC-alarm !{{|ikke}} aktiv"
+          "no": "TVOC-alarm !{{|ikke}} aktiv",
+          "nl": "TVOC alarm !{{is|is niet}} actief"
         },
         "args": [
           {
@@ -455,7 +449,8 @@
         "id": "alarm_charging_status",
         "title": {
           "en": "!{{Is|Isn't}} in charging mode",
-          "no": "Er !{{|ikke}} i ladding modus"
+          "no": "Er !{{|ikke}} i ladding modus",
+          "nl": "!{{Is|Is niet}} in opladen modus"
         },
         "args": [
           {
@@ -470,12 +465,12 @@
         "title": {
           "en": "Maximum power percentage !{{is|isn't}}",
           "no": "Maximum power percentage !{{is|isn't}}",
-          "nl": "Maximum power percentage !{{is|isn't}}"
+          "nl": "Maximaal vermogen percentage !{{is|is niet}}"
         },
         "titleFormatted": {
           "en": "Maximum power percentage !{{is|isn't}} [[mill_gen3oil_max_power_percentage]]",
           "no": "Maximum power percentage !{{is|isn't}} [[mill_gen3oil_max_power_percentage]]",
-          "nl": "Maximum power percentage !{{is|isn't}} [[mill_gen3oil_max_power_percentage]]"
+          "nl": "Maximum power percentage !{{is|is niet}} [[mill_gen3oil_max_power_percentage]]"
         },
         "args": [
           {
@@ -489,39 +484,31 @@
             "title": {
               "en": "Maximum power",
               "no": "Maximum power",
-              "nl": "Maximum power"
+              "nl": "Maximaal vermogen"
             },
             "values": [
               {
                 "id": "0",
                 "label": {
-                  "en": "0%",
-                  "no": "0%",
-                  "nl": "0%"
+                  "en": "0%"
                 }
               },
               {
                 "id": "40",
                 "label": {
-                  "en": "40%",
-                  "no": "40%",
-                  "nl": "40%"
+                  "en": "40%"
                 }
               },
               {
                 "id": "60",
                 "label": {
-                  "en": "60%",
-                  "no": "60%",
-                  "nl": "60%"
+                  "en": "60%"
                 }
               },
               {
                 "id": "100",
                 "label": {
-                  "en": "100%",
-                  "no": "100%",
-                  "nl": "100%"
+                  "en": "100%"
                 }
               }
             ]
@@ -535,12 +522,12 @@
         "title": {
           "en": "Set thermostat mode",
           "no": "Sett modus",
-          "nl": "Stel modus in"
+          "nl": "Stel thermostaat modus in"
         },
         "titleFormatted": {
           "en": "Set thermostat mode to [[mill_mode]]",
           "no": "Sett modus til [[mill_mode]]",
-          "nl": "Stel modus in naar [[mill_mode]]"
+          "nl": "Stel thermostaat modus in naar [[mill_mode]]"
         },
         "args": [
           {
@@ -606,12 +593,12 @@
         "title": {
           "en": "Set maximum power",
           "no": "Set maximum power",
-          "nl": "Set maximum power"
+          "nl": "Zet maximaal vermogen"
         },
         "titleFormatted": {
           "en": "Set maximum power to [[mill_gen3oil_max_power_percentage]]",
           "no": "Set maximum power to [[mill_gen3oil_max_power_percentage]]",
-          "nl": "Set maximum power to [[mill_gen3oil_max_power_percentage]]"
+          "nl": "Zet maximaal vermogen naar [[mill_gen3oil_max_power_percentage]]"
         },
         "args": [
           {
@@ -625,39 +612,31 @@
             "title": {
               "en": "Maximum power",
               "no": "Maximum power",
-              "nl": "Maximum power"
+              "nl": "Maximaal vermogen"
             },
             "values": [
               {
                 "id": "0",
                 "label": {
-                  "en": "0%",
-                  "no": "0%",
-                  "nl": "0%"
+                  "en": "0%"
                 }
               },
               {
                 "id": "40%",
                 "label": {
-                  "en": "40%",
-                  "no": "40%",
-                  "nl": "40%"
+                  "en": "40%"
                 }
               },
               {
                 "id": "60",
                 "label": {
-                  "en": "60%",
-                  "no": "60%",
-                  "nl": "60%"
+                  "en": "60%"
                 }
               },
               {
                 "id": "100",
                 "label": {
-                  "en": "100%",
-                  "no": "100%",
-                  "nl": "100%"
+                  "en": "100%"
                 }
               }
             ]
@@ -719,18 +698,19 @@
               "id": "power_consumption",
               "type": "number",
               "label": {
-                "en": "Power (W)",
-                "no": "Energi (W)",
-                "nl": "Energie (W)"
+                "en": "Power",
+                "no": "Energi",
+                "nl": "Energie"
               },
               "value": 1200,
               "min": 100,
               "max": 3600,
               "units": {
-                "en": "Watt"
+                "en": "W"
               },
               "hint": {
                 "en": "Max. power in watt that the heater uses when switched on. E.g. for the NE1200WIFI this will be 1200",
+                "nl": "Max. vermogen in watt dat de verwarming gebruikt wanneer deze is ingeschakeld. Bijvoorbeeld voor de NE1200WIFI zal dit 1200 zijn",
                 "no": "Maksimum energi når ovnen er påslått. F.eks. 1200 for AV1200WIFI/NE1200WIFI."
               }
             }
@@ -741,11 +721,7 @@
     },
     {
       "name": {
-        "en": "Mill Sense Air",
-        "no": "Mill Sense Air",
-        "se": "Mill Sense Air",
-        "da": "Mill Sense Air",
-        "nl": "Mill Sense Air"
+        "en": "Mill Sense Air"
       },
       "class": "sensor",
       "capabilities": [
@@ -768,13 +744,15 @@
         "alarm_temperature": {
           "title": {
             "en": "Temperature Alarm",
-            "no": "Temperatur Alarm"
+            "no": "Temperatur Alarm",
+            "nl": "Temperatuur alarm"
           }
         },
         "alarm_humidity": {
           "title": {
             "en": "Humidity Alarm",
-            "no": "Luftfuktighet Alarm"
+            "no": "Luftfuktighet Alarm",
+            "nl": "Vochtigheid alarm"
           }
         },
         "alarm_eco2": {
@@ -784,7 +762,11 @@
           "title": "TVOC Alarm"
         },
         "alarm_charging_status": {
-          "title": "Charging"
+          "title": {
+            "en": "Charging",
+            "no": "Lading",
+            "nl": "Opladen"
+          }
         }
       },
       "energy": {
@@ -819,11 +801,7 @@
     },
     {
       "name": {
-        "en": "Mill Silent Pro Compact",
-        "no": "Mill Silent Pro Compact",
-        "se": "Mill Silent Pro Compact",
-        "da": "Mill Silent Pro Compact",
-        "nl": "Mill Silent Pro Compact"
+        "en": "Mill Silent Pro Compact"
       },
       "class": "thermostat",
       "capabilities": [
@@ -843,19 +821,22 @@
         "alarm_temperature": {
           "title": {
             "en": "Temperature Alarm",
-            "no": "Temperatur Alarm"
+            "no": "Temperatur Alarm",
+            "nl": "Temperatuur alarm"
           }
         },
         "alarm_humidity": {
           "title": {
             "en": "Humidity Alarm",
-            "no": "Luftfuktighet Alarm"
+            "no": "Luftfuktighet Alarm",
+            "nl": "Vochtigheid alarm"
           }
         },
         "alarm_tvoc": {
           "title": {
             "en": "TVOC Alarm",
-            "no": "TVOC-Alarm"
+            "no": "TVOC-Alarm",
+            "nl": "TVOC alarm"
           }
         }
       },
@@ -949,12 +930,14 @@
           "type": "label",
           "label": {
             "en": "API Version",
-            "no": "API Versjon"
+            "no": "API Versjon",
+            "nl": "API-versie"
           },
           "value": "Cloud",
           "hint": {
             "en": "The API version device is using.",
-            "no": "API versjonen enheten bruker."
+            "no": "API versjonen enheten bruker.",
+            "nl": "De API-versie die het apparaat gebruikt."
           }
         },
         {
@@ -962,12 +945,14 @@
           "type": "label",
           "label": {
             "en": "Device Type",
-            "no": "Enhetstype"
+            "no": "Enhetstype",
+            "nl": "Apparaattype"
           },
           "value": "Heaters",
           "hint": {
             "en": "The device type.",
-            "no": "Enhetstype"
+            "no": "Enhetstype",
+            "nl": "Het type apparaat."
           }
         },
         {
@@ -975,12 +960,14 @@
           "type": "label",
           "label": {
             "en": "MAC Address",
-            "no": "MAC Adresse"
+            "no": "MAC Adresse",
+            "nl": "MAC-adres"
           },
           "value": "00:00:00:00:00:00",
           "hint": {
             "en": "The MAC address of the device.",
-            "no": "MAC adressen til enheten."
+            "no": "MAC adressen til enheten.",
+            "nl": "Het MAC-adres van het apparaat."
           }
         },
         {
@@ -988,12 +975,14 @@
           "type": "text",
           "label": {
             "en": "IP Address",
-            "no": "IP Adresse"
+            "no": "IP Adresse",
+            "nl": "IP-adres"
           },
           "value": "192.168.1.1",
           "hint": {
             "en": "The IP address of the device.",
-            "no": "IP adressen til enheten."
+            "no": "IP adressen til enheten.",
+            "nl": "Het IP-adres van het apparaat."
           }
         },
         {
@@ -1001,31 +990,34 @@
           "type": "label",
           "label": {
             "en": "House ID",
-            "no": "Hus ID"
+            "no": "Hus ID",
+            "nl": "Huis ID"
           },
           "value": "0",
           "hint": {
             "en": "The house ID of the device.",
-            "no": "Hus ID til enheten."
+            "no": "Hus ID til enheten.",
+            "nl": "Het huis ID van het apparaat."
           }
         },
         {
           "id": "power_consumption",
           "type": "number",
           "label": {
-            "en": "Power (W)",
-            "no": "Energi (W)",
-            "nl": "Energie (W)"
+            "en": "Power",
+            "no": "Energi",
+            "nl": "Energie"
           },
           "value": 1200,
           "min": 100,
           "max": 3600,
           "units": {
-            "en": "Watt"
+            "en": "W"
           },
           "hint": {
-            "en": "Max. power in watt that the heater uses when switched on. E.g. for the NE1200WIFI this will be 1200",
-            "no": "Maksimum energi når ovnen er påslått. F.eks. 1200 for AV1200WIFI/NE1200WIFI."
+            "en": "Max. power in watt that the heater uses when switched on. E.g. for the NE1200WIFI this will be 1200.",
+            "no": "Maksimum energi når ovnen er påslått. F.eks. 1200 for AV1200WIFI/NE1200WIFI.",
+            "nl": "Max. vermogen in watt dat de verwarming gebruikt wanneer deze is ingeschakeld. Bijvoorbeeld voor de NE1200WIFI zal dit 1200 zijn."
           }
         }
       ],
@@ -1039,15 +1031,18 @@
       "icon": "/drivers/mill-sense/assets/battery-charging.svg",
       "title": {
         "en": "Charging",
+        "nl": "Opladen",
         "no": "Ladding"
       },
       "label": {
         "true": {
           "en": "Yes",
+          "nl": "Ja",
           "no": "Ja"
         },
         "false": {
           "en": "No",
+          "nl": "Nee",
           "no": "Nei"
         }
       },
@@ -1119,15 +1114,18 @@
       "icon": "/drivers/mill-silent-pro-compact/assets/HEPA-filter.svg",
       "title": {
         "en": "Filter status",
+        "nl": "Filterstatus",
         "no": "Filterstatus"
       },
       "label": {
         "true": {
           "en": "Error",
+          "nl": "Fout",
           "no": "Feil"
         },
         "false": {
           "en": "OK",
+          "nl": "OK",
           "no": "Ok"
         }
       },
@@ -1139,7 +1137,11 @@
       "type": "boolean",
       "uiComponent": "sensor",
       "icon": "/drivers/mill-sense/assets/humidity.svg",
-      "title": "Humidity Alarm",
+      "title": {
+        "en": "Humidity Alarm",
+        "nl": "Vochtigheid alarm",
+        "no": "Fuktighetsalarm"
+      },
       "getable": true,
       "setable": false,
       "insights": true
@@ -1265,40 +1267,38 @@
     "mill_gen3oil_max_power_percentage": {
       "type": "enum",
       "title": {
-        "en": "Maximum Power %",
-        "no": "Maksimal effekt %"
+        "en": "Maximum Power",
+        "nl": "Maximaal vermogen",
+        "no": "Maksimal effekt"
       },
       "desc": {
         "en": "Set maximum power level in %",
+        "nl": "Stel het maximale vermogensniveau in %",
         "no": "Angi maksimalt effektnivå i %"
       },
       "values": [
         {
           "id": "0",
           "title": {
-            "en": "0%",
-            "no": "0%"
+            "en": "0%"
           }
         },
         {
           "id": "40",
           "title": {
-            "en": "40%",
-            "no": "40%"
+            "en": "40%"
           }
         },
         {
           "id": "60",
           "title": {
-            "en": "60%",
-            "no": "60%"
+            "en": "60%"
           }
         },
         {
           "id": "100",
           "title": {
-            "en": "100%",
-            "no": "100%"
+            "en": "100%"
           }
         }
       ],
@@ -1389,7 +1389,7 @@
         "false": {
           "en": "Idle",
           "no": "Inaktiv",
-          "nl": "Stil"
+          "nl": "Inactief"
         }
       },
       "desc": {
@@ -1408,24 +1408,27 @@
       "insightsTitleFalse": {
         "en": "Idle",
         "no": "Inaktiv",
-        "nl": "Stil"
+        "nl": "Inactief"
       }
     },
     "mill_silent_pro_mode": {
       "type": "enum",
       "title": {
         "en": "Fan mode",
+        "nl": "Ventilator modus",
         "no": "Vifter modus"
       },
       "desc": {
         "en": "Mode of the fan",
-        "no": "viftermodus"
+        "nl": "Modus van de ventilator",
+        "no": "Viftermodus"
       },
       "values": [
         {
           "id": "HARD_OFF",
           "title": {
             "en": "Hard off",
+            "nl": "Hard uit",
             "no": "Hardt av"
           }
         },
@@ -1433,6 +1436,7 @@
           "id": "SOFT_OFF",
           "title": {
             "en": "Off",
+            "nl": "Uit",
             "no": "Av"
           }
         },
@@ -1440,6 +1444,7 @@
           "id": "AUTO",
           "title": {
             "en": "Auto",
+            "nl": "Auto",
             "no": "Auto"
           }
         },
@@ -1447,6 +1452,7 @@
           "id": "SLEEP",
           "title": {
             "en": "Night",
+            "nl": "Nacht",
             "no": "Natt"
           }
         },
@@ -1454,6 +1460,7 @@
           "id": "BOOST",
           "title": {
             "en": "Boosted",
+            "nl": "Versterkt",
             "no": "Forsterket"
           }
         },
@@ -1461,6 +1468,7 @@
           "id": "MANUAL_LEVEL1",
           "title": {
             "en": "Manual til level 1",
+            "nl": "Handmatig op niveau 1",
             "no": "Manuelt på nivå 1"
           }
         },
@@ -1468,6 +1476,7 @@
           "id": "MANUAL_LEVEL2",
           "title": {
             "en": "Manual til level 2",
+            "nl": "Handmatig op niveau 2",
             "no": "Manuelt på nivå 2"
           }
         },
@@ -1475,6 +1484,7 @@
           "id": "MANUAL_LEVEL3",
           "title": {
             "en": "Manual til level 3",
+            "nl": "Handmatig op niveau 3",
             "no": "Manuelt på nivå 3"
           }
         },
@@ -1482,6 +1492,7 @@
           "id": "MANUAL_LEVEL4",
           "title": {
             "en": "Manual til level 4",
+            "nl": "Handmatig op niveau 4",
             "no": "Manuelt på nivå 4"
           }
         },
@@ -1489,6 +1500,7 @@
           "id": "MANUAL_LEVEL5",
           "title": {
             "en": "Manual til level 5",
+            "nl": "Handmatig op niveau 5",
             "no": "Manuelt på nivå 5"
           }
         },
@@ -1496,6 +1508,7 @@
           "id": "MANUAL_LEVEL6",
           "title": {
             "en": "Manual til level 6",
+            "nl": "Handmatig op niveau 6",
             "no": "Manuelt på nivå 6"
           }
         },
@@ -1503,6 +1516,7 @@
           "id": "MANUAL_LEVEL7",
           "title": {
             "en": "Manual at level 7",
+            "nl": "Handmatig op niveau 7",
             "no": "Manuelt på nivå 7"
           }
         }

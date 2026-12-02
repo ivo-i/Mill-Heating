@@ -5,7 +5,7 @@
             "title": {
                 "en": "Thermostat mode has changed",
                 "no": "Termostatmodus har endret seg",
-                "nl": "Modus van de thermostaat is gewijzigd"
+                "nl": "Thermostaat modus is gewijzigd"
             },
             "args": [],
             "tokens": [
@@ -95,12 +95,12 @@
             "title": {
                 "en": "Thermostat mode !{{is|isn't}}",
                 "no": "Termostatmodus !{{er|er ikke}}",
-                "nl": "Thermostaat mode !{{is|is niet}}"
+                "nl": "Thermostaat modus !{{is|is niet}}"
             },
             "titleFormatted": {
                 "en": "Thermostat mode !{{is|isn't}} [[mill_mode]]",
                 "no": "Termostatmodus !{{er|er ikke}} [[mill_mode]]",
-                "nl": "Thermostaat mode !{{is|is niet}} [[mill_mode]]"
+                "nl": "Thermostaat modus !{{is|is niet}} [[mill_mode]]"
             },
             "args": [
                 {
@@ -163,12 +163,12 @@
             "title": {
                 "en": "Set thermostat mode",
                 "no": "Sett modus",
-                "nl": "Stel modus in"
+                "nl": "Stel thermostaat modus in"
             },
             "titleFormatted": {
                 "en": "Set thermostat mode to [[mill_mode]]",
                 "no": "Sett modus til [[mill_mode]]",
-                "nl": "Stel modus in naar [[mill_mode]]"
+                "nl": "Stel thermostaat modus in naar [[mill_mode]]"
             },
             "args": [
                 {

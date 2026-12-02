@@ -4,15 +4,18 @@
     "icon": "/drivers/mill-silent-pro-compact/assets/HEPA-filter.svg",
     "title": {
         "en": "Filter status",
+        "nl": "Filterstatus",
         "no": "Filterstatus"
       },
       "label": {
         "true": {
           "en": "Error",
+          "nl": "Fout",
           "no": "Feil"
         },
         "false": {
           "en": "OK",
+          "nl": "OK",
           "no": "Ok"
         }
       },

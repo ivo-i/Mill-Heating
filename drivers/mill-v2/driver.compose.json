@@ -63,19 +63,20 @@
           "id": "power_consumption",
           "type": "number",
           "label": {
-            "en": "Power (W)",
-            "no": "Energi (W)",
-            "nl": "Energie (W)"
+            "en": "Power",
+            "no": "Energi",
+            "nl": "Energie"
           },
           "value": 1200,
           "min": 100,
           "max": 3600,
           "units": {
-            "en": "Watt"
+            "en": "W"
           },
           "hint": {
-            "en": "Max. power in watt that the heater uses when switched on. E.g. for the NE1200WIFI this will be 1200",
-            "no": "Maksimum energi når ovnen er påslått. F.eks. 1200 for AV1200WIFI/NE1200WIFI."
+            "en": "Max. power in watt that the heater uses when switched on. E.g. for the NE1200WIFI this will be 1200.",
+            "no": "Maksimum energi når ovnen er påslått. F.eks. 1200 for AV1200WIFI/NE1200WIFI.",
+            "nl": "Maximaal vermogen in watt dat de kachel gebruikt wanneer deze is ingeschakeld. Bijvoorbeeld voor de NE1200WIFI is dit 1200."
           }
         }
       ]

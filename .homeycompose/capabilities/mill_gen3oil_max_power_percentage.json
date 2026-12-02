@@ -1,40 +1,38 @@
 {
   "type": "enum",
   "title": {
-    "en": "Maximum Power %",
-    "no": "Maksimal effekt %"
+    "en": "Maximum Power",
+    "nl": "Maximaal vermogen",
+    "no": "Maksimal effekt"
   },
   "desc": {
     "en": "Set maximum power level in %",
+    "nl": "Stel het maximale vermogensniveau in %",
     "no": "Angi maksimalt effektnivå i %"
   },
   "values": [
     {
       "id": "0",
       "title": {
-        "en": "0%",
-        "no": "0%"
+        "en": "0%"
       }
     },
     {
       "id": "40",
       "title": {
-        "en": "40%",
-        "no": "40%"
+        "en": "40%"
       }
     },
     {
       "id": "60",
       "title": {
-        "en": "60%",
-        "no": "60%"
+        "en": "60%"
       }
     },
     {
       "id": "100",
       "title": {
-        "en": "100%",
-        "no": "100%"      
+        "en": "100%"
       }
     }
   ],

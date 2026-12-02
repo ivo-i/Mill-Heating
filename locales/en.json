@@ -3,10 +3,46 @@
     "title": "Add Mill heater",
     "intro": "If a valid Mill account is configured in the app settings sections of Homey, the heaters in your Mill account will be listed.",
     "buttonClose": "Close",
+    "buttonNext": "Next",
+    "conFailed": "Connection failed. Check the IP address and try again.",
+    "conSuccess": "Connection successful!",
     "messages": {
-      "busyValidation": "Validation account settings...",
+      "autoscanFailed": "Autoscan failed. Check that you have added devices in the Mill app.",
+      "busyAutoscan": "Autoscan in progress...",
+      "busyDiscover": "Trying to discover Mill devices...",
+      "busyValidation": "Checking account settings...",
       "busyGetHeaters": "Get heaters from account...",
+      "noDevices": "No Mill devices found in Cloud API. Check that you have added devices in the Mill app.",
       "notAuthorized": "Please enter correct Mill credentials in Settings before you try to pair new devices"
+    },
+    "login": {
+      "title": "Mill login credentials",
+      "username": "Email address/phone number (incl. country code (+XX))",
+      "password": "Password",
+      "login": "Log in"
+    },
+    "stepOne": {
+      "one": {
+        "title": "Which API would you like to use?",
+        "choice": "Choose between Local API and Cloud API",
+        "cloud": "Cloud API",
+        "local": "Local API (Gen 3 devices) Network scan",
+        "local2": "Local API (Gen 3 devices) IP address"
+      },
+      "two": {
+        "title": "Enter the IP address of the Mill heater for the local API",
+        "target": "IP address",
+        "note": "NOTE!",
+        "noteText": "You should set a static IP for your Mill heaters if you are going to use the local API, to avoid having to re-enter the heaters.",
+        "test": "Test connection"
+      },
+      "three": {
+        "title": "Autoscan",
+        "choice": "Select a standard gateway address or specify another one:",
+        "other": "Other",
+        "note": "Autoscan will automatically try to add all Mill devices connected to the same network as Homey. This is only possible with the local API. This may take a while. Be patient, and do not close the pairing window before the autoscan is complete. You will not receive any indications/messages until the autoscan is complete.",
+        "autoscan": "Autoscan"
+      }
     }
   },
   "settings": {

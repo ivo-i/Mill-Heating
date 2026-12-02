@@ -1,33 +1,32 @@
 <form class="homey-form" id="loginForm" style="display: none;">
 	<fieldset class="homey-form-fieldset">
-		<legend class="homey-form-legend">Login data</legend>
+		<legend class="homey-form-legend" data-i18n="pair.login.title"></legend>
 
 		<div class="homey-form-group">
-			<label class="homey-form-label" for="username">Epost-adresse/Telefonnummer (Inkl. landskode (+47))</label>
+			<label class="homey-form-label" for="username" data-i18n="pair.login.username"></label>
 			<input class="homey-form-input" id="username" type="text" value="" />
 		</div>
 		<div class="homey-form-group">
-			<label class="homey-form-label" for="password">Password</label>
+			<label class="homey-form-label" for="password" data-i18n="pair.login.password"></label>
 			<input class="homey-form-input" id="password" type="password" value="" />
 		</div>
 		<div class="homey-form-group">
-			<button class="homey-button homey-button-primary" id="loginButton" type="button">Login</button>
+			<button class="homey-button homey-button-primary" id="loginButton" type="button" data-i18n="pair.login.login"></button>
+		</div>
 	</fieldset>
 </form>
 <script type="application/javascript">
-	Homey.setTitle(Homey.__("Mill Heating"));
+	Homey.setTitle("Mill Heating");
 	Homey.showLoadingOverlay();
 
 	Homey.emit('getUserInfo').then(function (result) {
 		Homey.hideLoadingOverlay();
-		//console.log(result);
 		if (result.error) {
 			console.log("User does not have login information stored in settings. Requesting login information.");
 			return $('#loginForm').show();
 		} else {
 			console.log("User has login information stored in settings. Logging in.");
 			Homey.emit('login', result).then(function (result) {
-				//console.log(result);
 				if (result.error) {
 					console.log('Login failed.');
 					return Homey.setNavigationClose();
@@ -47,7 +46,6 @@
 		};
 		Homey.emit('login', loginData).then(function (result) {
 			Homey.hideLoadingOverlay();
-			//console.log(result);
 			if (result.error) {
 				console.log('Login failed.');
 				return Homey.setNavigationClose();
